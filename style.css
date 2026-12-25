@@ -193,6 +193,10 @@ main{
   margin:0 0 16px;
 }
 
+.section-marcas{
+  text-align: center;
+}
+
 .section-title:before,.section-title:after{
   content:"";
   height:1px;
