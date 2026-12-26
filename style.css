@@ -1,11 +1,11 @@
 :root{
-  --vinho:#590019; 
-  --vinho-escuro:#430013; 
-  --dourado:#c9a56a;
-  --creme:#fff7ed; 
-  --creme-2:#f8eadb; 
+  --vinho:#9f0330; 
+  --vinho-escuro:#21010a; 
+  --dourado:#815e26;
+  --creme:#e9e9e9; 
+  --creme-2:#dad8d881; 
   --texto:#3b2422; 
-  --borda:#dfc9ad;
+  --borda:#f3f3f3;
   --largura:1120px;
 }
 *{
