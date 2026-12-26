@@ -111,7 +111,7 @@ main{
 
 .main-nav{
   display:none;
-  background:var(--vinho-escuro);
+  background:var(--vinho);
   padding:10px 16px 16px;
 }
 
