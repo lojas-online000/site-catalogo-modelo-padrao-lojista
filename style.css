@@ -175,7 +175,7 @@ main{
 }
 
 .btn:hover{
-  background:var(--vinho-escuro);
+  background:var(--dourado);
 }
 
 .section{
@@ -431,6 +431,11 @@ main{
 
 .btn.instagram{
   background:var(--vinho);
+}
+
+.btn.endereco{
+  background-color: var(--dourado);
+  border: none;
 }
 
 .site-footer{
